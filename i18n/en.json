@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "langName": "English",
+    "switchTo": "മലയാളം",
+    "switchLabel": "Switch language to Malayalam"
+  },
+  "nav": {
+    "how": "How it works",
+    "why": "Why Wobz",
+    "faq": "FAQ",
+    "drive": "Drive with us",
+    "getApp": "Get the app",
+    "menu": "Menu",
+    "close": "Close menu",
+    "skip": "Skip to content",
+    "home": "Wobz home"
+  },
+  "loader": {
+    "label": "Loading the ride"
+  },
+  "story": {
+    "label": "Wobz story: from keys in hand to home",
+    "s1": {
+      "title": "Your car. Our driver.",
+      "sub": "Wobz sends a trusted driver to drive your own car around Kochi, so you can rest on late nights, airport runs and long trips.",
+      "book": "Book a driver",
+      "app": "Get the app",
+      "hint": "Scroll to ride"
+    },
+    "s2": {
+      "title": "Late night. Long day. Keys in your hand.",
+      "sub": "You shouldn't have to drive tired."
+    },
+    "s3": {
+      "title": "Tap. Book. Done.",
+      "sub": "Pick your trip type in the Wobz app and a driver is on the way.",
+      "chips": [
+        "Late nights",
+        "Airport runs",
+        "Long trips"
+      ],
+      "phoneAlt": "Wobz app home screen: a map of Kochi and the trip types In-City Round, In-City One Way, Mini Outstation and Outstation"
+    },
+    "s4": {
+      "title": "Your driver, at your door.",
+      "sub": "Your Wobz driver comes to you. Your car never leaves your sight.",
+      "badges": {
+        "ownCar": "Drives your own car",
+        "bookedInApp": "Booked in the Wobz app",
+        "tracked": "Every trip tracked in the app",
+        "fareUpfront": "Fare shown before you confirm",
+        "verified": "Background-verified drivers",
+        "insured": "Every trip insured"
+      },
+      "phoneAlt": "Wobz app screen: Your Private Driver, Anytime"
+    },
+    "s5": {
+      "title": "Sit back. In your own car.",
+      "sub": "Same seats, same music, same car. You just don't have to drive it.",
+      "mapLabel": "A stylised map of Kochi with a route that draws as you scroll, from Kakkanad across the city to Fort Kochi",
+      "places": {
+        "start": "Kakkanad",
+        "end": "Fort Kochi",
+        "mid": "Vyttila"
+      }
+    },
+    "s6": {
+      "title": "Home. Keys back in your hand.",
+      "sub": "Parked, locked and handed back. Goodnight."
+    },
+    "s7": {
+      "title": "One driver. Every kind of trip.",
+      "cards": [
+        {
+          "title": "Airport runs",
+          "body": "To and from Cochin International Airport, at any hour your flight demands."
+        },
+        {
+          "title": "Weddings & parties",
+          "body": "Celebrate properly. Your driver gets everyone home."
+        },
+        {
+          "title": "Long trips",
+          "body": "Munnar, Alleppey and beyond, without the tiring drive back."
+        },
+        {
+          "title": "Daily office drive",
+          "body": "Turn Kochi traffic into time to read, call or rest."
+        }
+      ]
+    },
+    "s8": {
+      "title": "Launching in Kochi on 25 December.",
+      "sub": "Join the waitlist and be first to ride.",
+      "waitlist": "Join waitlist",
+      "whatsapp": "Book on WhatsApp",
+      "driver": "Become a Wobz driver",
+      "live": "Wobz is live in Kochi.",
+      "countdownLabel": "Time until launch",
+      "units": {
+        "days": "Days",
+        "hours": "Hours",
+        "minutes": "Min",
+        "seconds": "Sec"
+      }
+    },
+    "stillAlt": [
+      "A car parked under a streetlight on a quiet Kochi night",
+      "Night street in Kochi with the car waiting",
+      "The car with headlights on, ready for a booked trip",
+      "A Wobz driver arriving at the car",
+      "The car driving through Kochi at night",
+      "The car parked at home, lights warm in the window",
+      "The car on the open road towards the hills",
+      "Kochi at dawn on launch day"
+    ]
+  },
+  "whatIs": {
+    "title": "What is Wobz?",
+    "body": "Wobz is a driver-booking service in Kochi, Kerala. You book through the Wobz app or WhatsApp, and a driver comes to you and drives your own car: home after a late night, to the airport, or on a long trip to places like Munnar and Alleppey. Wobz provides the driver, not the car. It launches in Kochi on 25 December 2026."
+  },
+  "how": {
+    "title": "How it works",
+    "sub": "Three steps, all in the Wobz app.",
+    "steps": [
+      {
+        "title": "Add your car",
+        "body": "Enter make, model, plate number, transmission and fuel type once.",
+        "alt": "Wobz app Add Vehicle screen with fields for make, model, year, colour, plate number, transmission and fuel type"
+      },
+      {
+        "title": "Choose your trip",
+        "body": "Set your pickup and pick In-City Round, In-City One Way, Mini Outstation or Outstation.",
+        "alt": "Wobz app home screen with a Kochi map and four trip type cards"
+      },
+      {
+        "title": "Track every trip",
+        "body": "See pending, active and completed trips in one place.",
+        "alt": "Wobz app Trips screen with Pending, Active, Completed and Cancelled tabs"
+      }
+    ]
+  },
+  "reels": {
+    "title": "Wobz on Instagram",
+    "sub": "Short rides, real roads, Kochi nights.",
+    "follow": "Follow on Instagram",
+    "items": {
+      "r1": "Reel: a late night pickup in Kochi",
+      "r2": "Reel: an early airport run",
+      "r3": "Reel: the road to Munnar",
+      "r4": "Reel: meet a Wobz driver"
+    }
+  },
+  "why": {
+    "title": "Why Wobz",
+    "items": [
+      {
+        "title": "Your own car",
+        "body": "No strange cab. You ride in the car you know, with your things where you left them."
+      },
+      {
+        "title": "Trained drivers",
+        "body": "Drivers who know Kochi roads and how to look after someone else's car."
+      },
+      {
+        "title": "Transparent fare",
+        "body": "See the fare before you confirm. No surprises at the end of the trip."
+      },
+      {
+        "title": "Late nights, 24/7",
+        "body": "Book a driver at 2 am as easily as at 2 pm."
+      },
+      {
+        "title": "Airport ready",
+        "body": "Early flights and late landings at Cochin International Airport."
+      },
+      {
+        "title": "Local Kochi team",
+        "body": "Built in Kochi, for Kochi. Real people you can reach on WhatsApp."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "items": [
+      {
+        "q": "What is Wobz?",
+        "a": "Wobz is a driver-booking service in Kochi, Kerala. A Wobz driver comes to you and drives your own car, for late nights, airport runs, long trips or your daily commute."
+      },
+      {
+        "q": "Do I need my own car?",
+        "a": "Yes. Wobz provides the driver, not the car. You add your car in the Wobz app once, with its make, model, plate number, transmission and fuel type."
+      },
+      {
+        "q": "Where does Wobz operate?",
+        "a": "Wobz starts in Kochi (Ernakulam), Kerala. You can also book outstation trips that start in Kochi, such as Munnar and Alleppey."
+      },
+      {
+        "q": "When does Wobz launch?",
+        "a": "Wobz launches in Kochi on 25 December 2026. Join the waitlist to hear first."
+      },
+      {
+        "q": "What kinds of trips can I book?",
+        "a": "In-City Round, In-City One Way, Mini Outstation and Outstation. That covers a night out, an airport drop, a wedding or a weekend in the hills."
+      },
+      {
+        "q": "How do I become a Wobz driver?",
+        "a": "Fill in the driver sign-up form on this page. The Wobz team in Kochi will contact you about the next steps."
+      }
+    ]
+  },
+  "forms": {
+    "waitlist": {
+      "title": "Join the waitlist",
+      "sub": "Be first to book when Wobz goes live in Kochi.",
+      "submit": "Join waitlist"
+    },
+    "driver": {
+      "title": "Drive with Wobz",
+      "sub": "Know Kochi roads and drive with care? Tell us about yourself.",
+      "submit": "Apply to drive"
+    },
+    "fields": {
+      "name": "Full name",
+      "phone": "Phone number",
+      "phoneHint": "10-digit mobile number",
+      "area": "Area in Kochi",
+      "areaHint": "e.g. Kakkanad",
+      "trip": "Trip type",
+      "tripOptions": [
+        "Late night / party",
+        "Airport run",
+        "Long trip (outstation)",
+        "Daily office drive",
+        "Other"
+      ],
+      "experience": "Years of driving experience",
+      "transmission": "Can drive",
+      "transmissionOptions": [
+        "Manual and automatic",
+        "Manual only",
+        "Automatic only"
+      ],
+      "choose": "Choose one"
+    },
+    "sending": "Sending...",
+    "success": "Thank you. We'll be in touch on WhatsApp.",
+    "error": "Something went wrong. Please message us on WhatsApp.",
+    "invalidPhone": "Please enter a valid 10-digit mobile number.",
+    "required": "Please fill in this field."
+  },
+  "footer": {
+    "tagline": "Your car. Our driver. Kochi, Kerala.",
+    "explore": "Explore",
+    "contact": "Contact",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "instagram": "Instagram",
+    "rights": "© 2026 Wobz. All rights reserved."
+  }
+}

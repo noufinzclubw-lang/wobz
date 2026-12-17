@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+.DS_Store
+
+# Local secrets
+.env*
+
+# Earlier build kept locally for reference (see README section 7)
+_previous-version/
+/src/
+public/screens/*.webp
+public/reels/*.webp
